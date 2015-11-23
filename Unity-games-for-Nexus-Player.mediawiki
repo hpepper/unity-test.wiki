@@ -1,0 +1,30 @@
+[TOC]
+= Introduction =
+
+== References ==
+* http://www.androidheadlines.com/2015/05/android-tv-sideload-apps-nexus-player-install-sideload-launcher.html
+
+== Putting the game on the Nexus Player ==
+
+==== Via ADB ====
+http://evang.dk/gamedevelopment/installing-unity-games-on-the-nexus-player/
+
+==== Via USB ====
+On the nexus player:
+
+# Enable dev
+## Settings
+## about?
+## Press 'ok' 7 times
+# Enable unknown source
+# Install ES Explorer
+#* http://phandroid.com/2014/11/26/how-to-sideload-apps-nexus-player/
+# Copy the .apk onto a USB, on the build machine.
+# unmount the USB from the build machine
+# Insert the USB on the Nexus Player
+# Start ES Explorer
+# Go to ? local
+# Choose SUB dev
+# Select the game
+# Select install
+# ...
